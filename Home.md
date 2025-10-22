@@ -24,11 +24,7 @@ Welcome to the QuickMeasure wiki!
    Right-click your mouse and restart the above steps.
    Click UI Button "Clear" Clear All Operations.
 
+<img width="1382" height="658" alt="image" src="https://github.com/user-attachments/assets/41f11b9c-f564-4d51-8dfa-cf824988ef77" />
 
-# Bluepeint Description:
-* Maps : Example map 
-* MediaActor : Play Video based on MediaActor 
-* MediaFramework: Play Video based on UMG
-* Sequence: player Video based on Sequence 
 
-[youtube](https://youtu.be/3BGPFR1k61k)
+[youtube](https://youtu.be/13s6wys7ZB8)
